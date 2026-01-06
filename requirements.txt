@@ -1,0 +1,22 @@
+numpy==1.24.3
+pandas==2.0.3
+scikit-learn==1.5.2
+matplotlib==3.7.1
+Pillow==9.4.0
+streamlit==1.27.0
+
+# Installation Instructions:
+# 1. Check if conda is available:
+#    conda --version
+#
+# 2. Create a new conda environment with Python 3.11:
+#    conda create -n myenv python=3.11
+#
+# 3. Activate the environment:
+#    conda activate myenv
+#
+# 4. Install the requirements:
+#    pip install -r requirements.txt
+#
+# 5. Run the application:
+#    streamlit run app.py
